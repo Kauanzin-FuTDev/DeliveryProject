@@ -1,6 +1,8 @@
-﻿namespace Domain.Entities;
+﻿using Domain.Entities.Commun;
 
-public class Order
+namespace Domain.Entities;
+
+public class Order : BaseEntity
 {
-    
+    public string Description { get; private set; }
 }
