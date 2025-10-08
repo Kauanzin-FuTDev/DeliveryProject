@@ -43,10 +43,11 @@ public class Product : BaseEntity
             CreatedAt = DateTime.Now,
             IsActive = true
         };
-       
         
         return product;
     }
+
+
     public void UpdateProduct(string name, string description, decimal price, int stockQuantity)
     {
         if (string.IsNullOrWhiteSpace(name) || name.Length < 3 || name.Length > 15)
