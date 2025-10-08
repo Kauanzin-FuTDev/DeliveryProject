@@ -30,6 +30,7 @@ public class Product : BaseEntity
             CreatedAt = DateTime.Now,
             IsActive = true
         };
+       
         
         return product;
     }
@@ -72,6 +73,5 @@ public class Product : BaseEntity
             throw new DomainException("Insufficient stock.");
         StockQuantity += quantity;
     }
-    
 }
     

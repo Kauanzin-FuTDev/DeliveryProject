@@ -1,5 +1,4 @@
-﻿using System.ComponentModel.DataAnnotations;
-using Domain.Entities.Commun;
+﻿using Domain.Entities.Commun;
 using Domain.Exception;
 
 namespace Domain.Entities;
@@ -12,7 +11,7 @@ public class User : BaseEntity
     public int PhoneNumber { get; private set; }
     public string Address { get; private set; }
     public string CPF { get; private set; }
-    public bool Gender  { get; private set; } // true = Male, false = Female
+    public bool Gender  { get; private set; }
     public string Email { get; private set; }
     public string Password { get; private set; }
     public DateTime Age { get; private set; } 
@@ -27,9 +26,10 @@ public class User : BaseEntity
     #endregion
 
     #region Constructor
+
     public User()
     {
-       
+        
     }
     
     public User(string name, string email, string password, DateTime age, string cpf)
@@ -40,7 +40,7 @@ public class User : BaseEntity
         Age = age;
         CPF = cpf;
     }
-    
+
     #endregion
 
     #region Methods
@@ -133,7 +133,8 @@ public class User : BaseEntity
         
         return order;
     }
-
+    
+ 
 
     
     private static bool Validation(string name, string email, string password, DateTime age,
