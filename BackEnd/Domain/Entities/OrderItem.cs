@@ -1,6 +1,6 @@
 ﻿namespace Domain.Entities;
 
-public class OrderItens
+public class OrderItem
 {
     public int Id { get; set; }
     public required Order OrderId { get; set; }
